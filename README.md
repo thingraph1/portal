@@ -1,83 +1,40 @@
-# official-website
+# thingraph.site
 
-# Getting Started with Create React App
+The Thingraph company website: what we build (apps, the x-viewer SDK, open-source projects) and how to reach us.
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Plain HTML and CSS, no build step, no JavaScript, no third-party requests (no Google Fonts, analytics or CDNs),
+so it passes a strict Content Security Policy and needs no cookie banner.
 
-## Available Scripts
+```
+index.html            English home page (default)
+zh/index.html         Chinese home page
+404.html
+assets/css/site.css   all styles; colors are CSS variables at the top
+assets/img/           screenshots (WebP), logo mark, wordmark sprite, social image (og.jpg), WeChat QR code
+_headers              security and cache headers for Cloudflare Pages (GitHub Pages ignores it)
+CNAME                 custom domain for GitHub Pages
+```
 
-In the project directory, you can run:
+## Preview
 
-### `npm start`
+```sh
+python3 -m http.server 8000     # then open http://localhost:8000
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Editing
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- Both pages have the same structure. When you change one, change the other.
+- The numbers in the hero (installs, stars, downloads) are written by hand; the comment above them says where
+  they come from. Update them every few months.
+- Screenshots are rendered from the public sample files in
+  [dwg-viewer-example](https://github.com/thingraph/dwg-viewer-example) and the BIM Viewer demo. Keep images under
+  ~150 KB (WebP, 1200–1600 px wide).
+- No inline `style="..."` attributes or inline scripts: the Content Security Policy in `_headers` blocks them.
 
-### `npm test`
+## Deploy
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+**GitHub Pages** (current): Settings → Pages → Source: *Deploy from a branch*, `main`, folder `/ (root)`.
+The custom domain comes from `CNAME`.
 
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-
-
-### 说明
-
-- 先去https://landing.ant.design/edit/index-cn#uid=6821634d685d2315e6932f4e编辑内容
-
-- 编辑完下载编辑的edit-data.json，替换到项目中
-
-- 下载源码Home文件夹，替换到项目中
-
-- 如果用到图片，先上传https://postimg.cc/gallery/vBRLQnn到图床，并同步下载原图到public/assets/images文件夹下，保证图片不丢失
+**Cloudflare Pages** (planned, see the domain plan): create a Pages project connected to this repository with no
+build command and output directory `/`. `_headers` then applies the security and cache headers.

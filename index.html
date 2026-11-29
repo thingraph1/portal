@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Thingraph – CAD and BIM viewers for the browser</title>
+    <meta
+        name="description"
+        content="Open DWG, DXF, PDF and 3D models in the browser, VS Code and Google Drive. Free viewers for everyone, and the x-viewer SDK for developers. Files stay on your device."
+    />
+    <link rel="canonical" href="https://www.thingraph.site/" />
+    <link rel="alternate" hreflang="en" href="https://www.thingraph.site/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://www.thingraph.site/zh/" />
+    <link rel="alternate" hreflang="x-default" href="https://www.thingraph.site/" />
+    <meta name="theme-color" content="#090c14" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Thingraph" />
+    <meta property="og:title" content="Thingraph – CAD and BIM viewers for the browser" />
+    <meta
+        property="og:description"
+        content="DWG, DXF, PDF and 3D models in the browser, VS Code and Google Drive. Free viewers, and the x-viewer SDK for developers."
+    />
+    <meta property="og:url" content="https://www.thingraph.site/" />
+    <meta property="og:image" content="https://www.thingraph.site/assets/img/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="/assets/css/site.css" />
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Thingraph",
+            "url": "https://www.thingraph.site/",
+            "logo": "https://www.thingraph.site/apple-touch-icon.png",
+            "email": "thingraph@outlook.com",
+            "sameAs": ["https://github.com/thingraph", "https://www.youtube.com/@ThinGraph"]
+        }
+    </script>
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <nav class="wrap nav" aria-label="Main">
+            <a class="logo" href="/" aria-label="Thingraph home">
+                <img src="/assets/img/mark.png" alt="" width="28" height="28" />
+                <svg aria-hidden="true" viewBox="0 0 515.78 47.21"><use href="/assets/img/wordmark.svg#wordmark" /></svg>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#apps">Apps</a></li>
+                <li><a href="#sdk">SDK</a></li>
+                <li><a href="#open-source">Open source</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-end">
+                <a class="lang" href="/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+                <a class="btn btn-ghost btn-sm" href="https://github.com/thingraph">
+                    <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+                    GitHub
+                </a>
+                <details class="menu">
+                    <summary aria-label="Menu">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+                    </summary>
+                    <div class="menu-panel">
+                        <a href="#apps">Apps</a>
+                        <a href="#sdk">SDK</a>
+                        <a href="#open-source">Open source</a>
+                        <a href="#contact">Contact</a>
+                        <a href="https://github.com/thingraph">GitHub</a>
+                    </div>
+                </details>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="wrap">
+                <span class="eyebrow"><span class="dot"></span>DWG · DXF · PDF · glTF · IFC · STEP</span>
+                <h1 id="hero-title">CAD and BIM, <span class="grad">right in the browser</span></h1>
+                <p class="lede">
+                    Thingraph builds fast WebGL viewers for drawings and 3D models: free apps for the web, VS Code and
+                    Google Drive, and the x-viewer SDK to put the same viewer into your own product.
+                </p>
+                <div class="hero-cta">
+                    <a class="btn btn-primary" href="https://cad.thingraph.site/">Open the CAD Viewer</a>
+                    <a class="btn btn-ghost" href="#sdk">Build with the SDK →</a>
+                </div>
+                <!-- Numbers as of Nov 2026: VS Code Marketplace + Open VSX installs of the DWG/CAD/GCode extensions
+                     (25.6k), stars across github.com/thingraph and the older pattern-x repositories (850),
+                     npm downloads of @x-viewer/core in the last 30 days (3.1k). Update from time to time. -->
+                <ul class="stats">
+                    <li><strong>25,000+</strong>extension installs</li>
+                    <li><strong>800+</strong>GitHub stars</li>
+                    <li><strong>3,000+</strong>npm downloads a month</li>
+                </ul>
+
+                <div class="showcase">
+                    <figure class="window">
+                        <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>floor-plan-21F.dxf</span></div>
+                        <img
+                            src="/assets/img/plan-2d-detail.webp"
+                            width="1200"
+                            height="751"
+                            alt="An office floor plan with furniture, dimensions and annotations, rendered by x-viewer"
+                            fetchpriority="high"
+                        />
+                    </figure>
+                    <figure class="float-card">
+                        <img src="/assets/img/bim-school.webp" width="1200" height="750" alt="A 3D school building model" loading="lazy" />
+                        <figcaption>3D · glTF</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section id="apps" aria-labelledby="apps-title">
+            <div class="wrap">
+                <div class="section-head">
+                    <div class="kicker">Free apps</div>
+                    <h2 id="apps-title">Open a drawing where you already work</h2>
+                    <p>Free to use. Files are opened on your device and never uploaded to our servers.</p>
+                </div>
+                <div class="grid grid-apps">
+                    <article class="card card-wide">
+                        <div class="card-media"><img src="/assets/img/mechanical.webp" width="1200" height="900" alt="A mechanical drawing of a gearbox with sections and a parts list" loading="lazy" /></div>
+                        <div class="card-body">
+                            <h3>CAD Viewer</h3>
+                            <p>View 2D drawings and 3D models online, from your computer or straight from Google Drive.</p>
+                            <ul class="tags"><li>Web</li><li>DWG · DXF</li><li>glTF · OBJ · FBX · STL</li></ul>
+                            <div class="card-links"><a class="btn btn-primary btn-sm" href="https://cad.thingraph.site/">Open viewer</a></div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card-body">
+                            <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3l-6 10 3 5h14l3-5-6-10z"/><path d="M8 3l7 12M16 3l-7 12M5 18l3-5h13"/></svg></div>
+                            <h3>DWG Viewer for Google Drive</h3>
+                            <p>Right-click a DWG or DXF file in Google Drive, choose <em>Open with</em>, and view it without downloading anything.</p>
+                            <ul class="tags"><li>Google Drive</li><li>DWG · DXF</li></ul>
+                            <div class="card-links"><a class="btn btn-ghost btn-sm" href="https://drive.thingraph.site/">Learn more</a></div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card-body">
+                            <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3l5 2.5v13L16 21 5 12z"/><path d="M16 3v18M5 12L3 10.5v3z"/></svg></div>
+                            <h3>DWG Viewer and CAD Viewer for VS Code</h3>
+                            <p>Click a <code>.dwg</code>, <code>.dxf</code> or 3D model in your project and it opens in an editor tab. Works in Cursor, VSCodium and Windsurf too.</p>
+                            <ul class="tags"><li>VS Code</li><li>Open VSX</li></ul>
+                            <div class="card-links">
+                                <a class="btn btn-ghost btn-sm" href="https://marketplace.visualstudio.com/items?itemName=thingraph.dwg-viewer">DWG Viewer</a>
+                                <a class="btn btn-ghost btn-sm" href="https://marketplace.visualstudio.com/items?itemName=thingraph.cad-viewer">CAD Viewer</a>
+                                <a class="btn btn-ghost btn-sm" href="https://open-vsx.org/namespace/thingraph">Open VSX</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card-body">
+                            <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18h16M6 18l2-6h8l2 6M9 12V6h6v6M11 6V3h2v3"/></svg></div>
+                            <h3>GCode Viewer</h3>
+                            <p>Preview sliced toolpaths and print-ready models before you print. In the browser or in VS Code.</p>
+                            <ul class="tags"><li>Web</li><li>VS Code</li><li>3D printing</li></ul>
+                            <div class="card-links">
+                                <a class="btn btn-ghost btn-sm" href="https://gcode.thingraph.site/">Open viewer</a>
+                                <a class="btn btn-ghost btn-sm" href="https://marketplace.visualstudio.com/items?itemName=thingraph.gcode-viewer">VS Code</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="sdk" aria-labelledby="sdk-title">
+            <div class="wrap sdk">
+                <div>
+                    <div class="kicker">For developers</div>
+                    <h2 id="sdk-title">The x-viewer SDK</h2>
+                    <p class="lede lede-left">
+                        The engine behind our apps, as a JavaScript library. Add drawing and model viewing to your web
+                        app with a few lines of code, and keep your users' files on their devices.
+                    </p>
+                    <ul class="checks">
+                        <li><strong>DWG, DXF and PDF</strong> with layouts, layers, SHX and TrueType fonts, hatches and line types</li>
+                        <li><strong>Measure and mark up</strong> distances, areas and angles with snapping, in imperial or metric units</li>
+                        <li><strong>Compare revisions (early access)</strong>: see what was added, removed and changed between two drawings</li>
+                        <li><strong>3D and BIM</strong>: glTF, IFC, OBJ, FBX, STL and STEP, with sections and measurement</li>
+                        <li><strong>Runs in the browser</strong>: no server-side conversion, works on intranets and offline</li>
+                    </ul>
+                    <div class="hero-cta cta-left">
+                        <a class="btn btn-primary" href="https://dwg.thingraph.site/">Live demos</a>
+                        <a class="btn btn-ghost" href="https://github.com/thingraph/dwg-viewer-example">Examples on GitHub</a>
+                        <a class="btn btn-ghost" href="https://www.npmjs.com/package/@x-viewer/core">npm</a>
+                    </div>
+                    <p class="note">
+                        The core viewer (<code>@x-viewer/core</code>) is free for commercial use (closed source), and our
+                        plugins, UI, Web Component and React packages are MIT. Commercial DWG parsing (powered by
+                        MLightCAD), drawing comparison (early access) and priority support are available under a
+                        commercial license — <a href="#contact">talk to us</a>.
+                    </p>
+                </div>
+                <div class="code" role="figure" aria-label="Code example">
+                    <div class="code-tabs" aria-hidden="true"><span class="on">viewer.js</span><span>index.html</span></div>
+<pre><code><span class="c">// npm install three @x-viewer/core @x-viewer/dwg</span>
+<span class="k">import</span> { <span class="f">Viewer2d</span> } <span class="k">from</span> <span class="s">"@x-viewer/core"</span>;
+<span class="k">import</span> { <span class="f">enableDwgSupport</span> } <span class="k">from</span> <span class="s">"@x-viewer/dwg"</span>;
+
+<span class="f">enableDwgSupport</span>();
+<span class="k">const</span> viewer = <span class="k">new</span> <span class="f">Viewer2d</span>({ containerId: <span class="s">"viewer"</span> });
+<span class="k">await</span> viewer.<span class="f">setFont</span>([<span class="s">"/fonts/hershey-simplex.shx"</span>]);
+<span class="k">await</span> viewer.<span class="f">loadModel</span>({
+    modelId: <span class="s">"plan"</span>,
+    src: <span class="s">"/drawings/plan.dwg"</span>,
+});
+viewer.<span class="f">goToHomeView</span>();</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section aria-labelledby="gallery-title">
+            <div class="wrap">
+                <div class="section-head">
+                    <div class="kicker">See it in action</div>
+                    <h2 id="gallery-title">From floor plans to full buildings</h2>
+                    <p>Screenshots from our viewers with sample files from our public example projects.</p>
+                </div>
+                <div class="gallery">
+                    <figure class="g-wide">
+                        <img src="/assets/img/compare.webp" width="1600" height="612" alt="Two revisions of a drawing side by side, with added and removed parts in green and red" loading="lazy" />
+                        <figcaption>Revision comparison</figcaption>
+                    </figure>
+                    <figure class="g-tall">
+                        <img src="/assets/img/bim-rac.webp" width="1200" height="750" alt="A 3D house model with terrain and wind turbines" loading="lazy" />
+                        <figcaption>BIM model</figcaption>
+                    </figure>
+                    <figure class="g-third">
+                        <img src="/assets/img/elevations.webp" width="1200" height="750" alt="Door and window elevations on two sheets" loading="lazy" />
+                        <figcaption>Sheets and title blocks</figcaption>
+                    </figure>
+                    <figure class="g-third">
+                        <img src="/assets/img/plan-2d.webp" width="1600" height="999" alt="A complete office floor plan" loading="lazy" />
+                        <figcaption>Floor plan</figcaption>
+                    </figure>
+                    <figure class="g-third">
+                        <img src="/assets/img/mechanical.webp" width="1200" height="900" alt="A mechanical assembly drawing" loading="lazy" />
+                        <figcaption>Mechanical</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <div class="band">
+            <div class="wrap band-inner">
+                <div>
+                    <h3>Your files stay with you</h3>
+                    <p>Drawings are opened and rendered on your device. Nothing is uploaded to our servers.</p>
+                </div>
+                <div>
+                    <h3>Fast with large drawings</h3>
+                    <p>WebGL rendering with batching and instancing keeps big sheets smooth to pan and zoom.</p>
+                </div>
+                <div>
+                    <h3>Built in the open</h3>
+                    <p>Examples and issue tracking on GitHub, so you can see how it works before you commit.</p>
+                </div>
+            </div>
+        </div>
+
+        <section id="open-source" aria-labelledby="oss-title">
+            <div class="wrap">
+                <div class="section-head">
+                    <div class="kicker">Open source and labs</div>
+                    <h2 id="oss-title">More from Thingraph</h2>
+                    <p>Projects we've built on the same rendering technology. Free to try, fork and learn from.</p>
+                </div>
+                <div class="oss">
+                    <a href="https://github.com/thingraph/bim-viewer">
+                        <strong>BIM Viewer</strong>
+                        <span>Web viewer for glTF, IFC, OBJ, FBX, DAE and STL models, built on three.js and Vue.</span>
+                        <em>github.com/thingraph/bim-viewer</em>
+                    </a>
+                    <a href="https://github.com/thingraph/scene-editor">
+                        <strong>Scene Editor</strong>
+                        <span>A WebGL SDK and editor for building 2D and 3D scenes in the browser.</span>
+                        <em>github.com/thingraph/scene-editor</em>
+                    </a>
+                    <a href="https://github.com/thingraph/server-room">
+                        <strong>Data center twin</strong>
+                        <span>Interactive data center visualization: rooms, racks and devices in 3D.</span>
+                        <em>github.com/thingraph/server-room</em>
+                    </a>
+                    <a href="https://bp3d.thingraph.site/">
+                        <strong>Interior planner</strong>
+                        <span>Lay out rooms and furniture for retail and interior projects.</span>
+                        <em>bp3d.thingraph.site</em>
+                    </a>
+                    <a href="https://github.com/pattern-x/gemini-viewer-examples">
+                        <strong>Gemini Viewer (legacy)</strong>
+                        <span>The predecessor of x-viewer. New projects should start with x-viewer.</span>
+                        <em>github.com/pattern-x/gemini-viewer-examples</em>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-title">
+            <div class="wrap">
+                <div class="contact">
+                    <div>
+                        <div class="kicker">Contact</div>
+                        <h2 id="contact-title">Let's talk about your project</h2>
+                        <p>
+                            Commercial licenses, integrating x-viewer into your product, custom features or a drawing
+                            that won't open: we're happy to help.
+                        </p>
+                        <a class="btn btn-primary" href="mailto:thingraph@outlook.com">Email us</a>
+                    </div>
+                    <ul class="contact-list">
+                        <li>
+                            <a href="mailto:thingraph@outlook.com">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+                                <span>thingraph@outlook.com<small>Sales, licensing and private files</small></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/thingraph/dwg-viewer-example/issues/new/choose">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+                                <span>Report a problem<small>GitHub issues, for all our apps and the SDK</small></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.youtube.com/@ThinGraph">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="M10 9.5v5l4.5-2.5z"/></svg>
+                                <span>YouTube<small>Demos and walkthroughs</small></span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="foot">
+                <div>
+                    <a class="logo" href="/" aria-label="Thingraph home">
+                        <img src="/assets/img/mark.png" alt="" width="28" height="28" />
+                        <svg aria-hidden="true" viewBox="0 0 515.78 47.21"><use href="/assets/img/wordmark.svg#wordmark" /></svg>
+                    </a>
+                    <p class="foot-about">2D and 3D rendering for engineering and construction, in the browser.</p>
+                </div>
+                <div>
+                    <h4>Apps</h4>
+                    <ul>
+                        <li><a href="https://cad.thingraph.site/">CAD Viewer</a></li>
+                        <li><a href="https://drive.thingraph.site/">Google Drive</a></li>
+                        <li><a href="https://marketplace.visualstudio.com/publishers/thingraph">VS Code extensions</a></li>
+                        <li><a href="https://gcode.thingraph.site/">GCode Viewer</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Developers</h4>
+                    <ul>
+                        <li><a href="https://dwg.thingraph.site/">Live demos</a></li>
+                        <li><a href="https://github.com/thingraph/dwg-viewer-example">Examples</a></li>
+                        <li><a href="https://www.npmjs.com/package/@x-viewer/core">npm package</a></li>
+                        <li><a href="https://github.com/thingraph/dwg-viewer-example/discussions">Discussions</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="mailto:thingraph@outlook.com">Contact</a></li>
+                        <li><a href="https://github.com/thingraph">GitHub</a></li>
+                        <li><a href="https://www.youtube.com/@ThinGraph">YouTube</a></li>
+                        <li><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="foot-bottom">
+                <span>© 2026 Thingraph</span>
+                <span>AutoCAD and DWG are trademarks of Autodesk, Inc. Thingraph is not affiliated with Autodesk.</span>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
