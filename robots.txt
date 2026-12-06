@@ -1,17 +1,4 @@
+# robots.txt generated at https://www.sojson.com/robots/
+Disallow:https://www.thingraph.site/sitemap.xml
 User-agent: *
-Allow: /
-
-Sitemap: https://thingraph.site/sitemap.xml
-
-# AI model crawlers
-User-agent: GPTBot
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: anthropic-ai
-Allow: /
+Disallow:
