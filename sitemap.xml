@@ -1,16 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-    xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-    xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-       http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd"
->
-
-<url>
- <loc>http://www.thingraph.site/</loc>
- <priority>0.3</priority>
- <lastmod>2025-05-27</lastmod>
- <changefreq>weekly</changefreq>
-</url>
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.thingraph.site/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.thingraph.site/zh/"/>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://www.thingraph.site/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.thingraph.site/"/>
+    <lastmod>2026-11-29</lastmod>
+  </url>
 </urlset>
