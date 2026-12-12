@@ -212,11 +212,11 @@ a {
     transform: translateY(-1px);
 }
 .btn-primary {
-    background: var(--text);
-    color: #0b0e16;
+    background: var(--brand-strong);
+    color: #ffffff;
 }
 .btn-primary:hover {
-    background: #fff;
+    background: var(--brand);
 }
 .btn-ghost {
     border-color: var(--line-strong);

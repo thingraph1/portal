@@ -25,7 +25,7 @@
     <meta property="og:url" content="https://www.thingraph.site/" />
     <meta property="og:image" content="https://www.thingraph.site/assets/img/og.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="stylesheet" href="/assets/css/site.css" />
+    <link rel="stylesheet" href="/assets/css/site.css?v=20261207" />
     <script type="application/ld+json">
         {
             "@context": "https://schema.org",
@@ -50,6 +50,7 @@
             <ul class="nav-links">
                 <li><a href="#apps">Apps</a></li>
                 <li><a href="#sdk">SDK</a></li>
+                <li><a href="https://docs.thingraph.site/">Docs</a></li>
                 <li><a href="#open-source">Open source</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -85,7 +86,7 @@
                     Google Drive, and the x-viewer SDK to put the same viewer into your own product.
                 </p>
                 <div class="hero-cta">
-                    <a class="btn btn-primary" href="https://cad.thingraph.site/">Open the CAD Viewer</a>
+                    <a class="btn btn-primary" href="https://cad.thingraph.site/">Open the viewers</a>
                     <a class="btn btn-ghost" href="#sdk">Build with the SDK →</a>
                 </div>
                 <!-- Numbers as of Nov 2026: VS Code Marketplace + Open VSX installs of the DWG/CAD/GCode extensions
@@ -141,7 +142,7 @@
                         <div class="card-body">
                             <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3l-6 10 3 5h14l3-5-6-10z"/><path d="M8 3l7 12M16 3l-7 12M5 18l3-5h13"/></svg></div>
                             <h3>Google Drive Apps</h3>
-                            <p>Right-click a 2D DWG/DXF (<strong>DWG Viewer</strong>) or 3D model (<strong>CAD Viewer</strong>) in Google Drive, choose <em>Open with</em>, and view it without downloading anything.</p>
+                            <p>Right-click a 2D DWG/DXF (<strong>DWG Viewer</strong>) or 3D model (<strong>CAD Viewer</strong>) in Google Drive, choose <em>Open with</em>, and view it without a manual download.</p>
                             <ul class="tags"><li>Google Drive</li><li>2D &amp; 3D</li></ul>
                             <div class="card-links">
                                 <a class="btn btn-ghost btn-sm" href="https://drive.thingraph.site/">DWG Viewer</a>
@@ -195,7 +196,8 @@
                         <li><strong>Runs in the browser</strong>: no server-side conversion, works on intranets and offline</li>
                     </ul>
                     <div class="hero-cta cta-left">
-                        <a class="btn btn-primary" href="https://dwg.thingraph.site/">Live demos</a>
+                        <a class="btn btn-primary" href="https://docs.thingraph.site/guide/getting-started">Get started</a>
+                        <a class="btn btn-ghost" href="https://dwg.thingraph.site/">Live demos</a>
                         <a class="btn btn-ghost" href="https://github.com/thingraph1/dwg-viewer-example">Examples on GitHub</a>
                         <a class="btn btn-ghost" href="https://www.npmjs.com/package/@x-viewer/core">npm</a>
                     </div>
@@ -207,7 +209,7 @@
                     </p>
                 </div>
                 <div class="code" role="figure" aria-label="Code example">
-                    <div class="code-tabs" aria-hidden="true"><span class="on">viewer.js</span><span>index.html</span></div>
+                    <div class="code-tabs" aria-hidden="true"><span class="on">viewer.js</span></div>
 <pre><code><span class="c">// npm install three @x-viewer/core @x-viewer/dwg</span>
 <span class="k">import</span> { <span class="f">Viewer2d</span> } <span class="k">from</span> <span class="s">"@x-viewer/core"</span>;
 <span class="k">import</span> { <span class="f">enableDwgSupport</span> } <span class="k">from</span> <span class="s">"@x-viewer/dwg"</span>;
@@ -220,6 +222,7 @@
     src: <span class="s">"/drawings/plan.dwg"</span>,
 });
 viewer.<span class="f">goToHomeView</span>();</code></pre>
+                    <p class="note"><a href="https://docs.thingraph.site/guide/getting-started">Complete installation, font and container setup →</a></p>
                 </div>
             </div>
         </section>
@@ -369,6 +372,7 @@ viewer.<span class="f">goToHomeView</span>();</code></pre>
                 <div>
                     <h4>Developers</h4>
                     <ul>
+                        <li><a href="https://docs.thingraph.site/">Documentation</a></li>
                         <li><a href="https://dwg.thingraph.site/">Live demos</a></li>
                         <li><a href="https://github.com/thingraph1/dwg-viewer-example">Examples</a></li>
                         <li><a href="https://www.npmjs.com/package/@x-viewer/core">npm package</a></li>

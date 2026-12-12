@@ -26,7 +26,7 @@
     <meta property="og:locale" content="zh_CN" />
     <meta property="og:image" content="https://www.thingraph.site/assets/img/og.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="stylesheet" href="/assets/css/site.css" />
+    <link rel="stylesheet" href="/assets/css/site.css?v=20261207" />
     <script type="application/ld+json">
         {
             "@context": "https://schema.org",
@@ -51,6 +51,7 @@
             <ul class="nav-links">
                 <li><a href="#apps">应用</a></li>
                 <li><a href="#sdk">开发者 SDK</a></li>
+                <li><a href="https://docs.thingraph.site/zh/">文档</a></li>
                 <li><a href="#open-source">开源项目</a></li>
                 <li><a href="#contact">联系我们</a></li>
             </ul>
@@ -86,7 +87,7 @@
                     也提供 x-viewer SDK，把同样的查看器集成到你自己的产品里。
                 </p>
                 <div class="hero-cta">
-                    <a class="btn btn-primary" href="https://cad.thingraph.site/">打开 CAD Viewer</a>
+                    <a class="btn btn-primary" href="https://cad.thingraph.site/">打开查看器</a>
                     <a class="btn btn-ghost" href="#sdk">用 SDK 开发 →</a>
                 </div>
                 <!-- Numbers as of Nov 2026: VS Code Marketplace + Open VSX installs of the DWG/CAD/GCode extensions
@@ -142,7 +143,7 @@
                         <div class="card-body">
                             <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3l-6 10 3 5h14l3-5-6-10z"/><path d="M8 3l7 12M16 3l-7 12M5 18l3-5h13"/></svg></div>
                             <h3>Google Drive 插件</h3>
-                            <p>在 Google Drive 里右键二维 DWG/DXF（<strong>DWG Viewer</strong>）或三维模型（<strong>CAD Viewer</strong>），选择“打开方式”，无需下载即可查看。</p>
+                            <p>在 Google Drive 里右键二维 DWG/DXF（<strong>DWG Viewer</strong>）或三维模型（<strong>CAD Viewer</strong>），选择“打开方式”，无需手动下载即可查看。</p>
                             <ul class="tags"><li>Google Drive</li><li>二维与三维</li></ul>
                             <div class="card-links">
                                 <a class="btn btn-ghost btn-sm" href="https://drive.thingraph.site/">DWG Viewer</a>
@@ -196,7 +197,8 @@
                         <li><strong>纯浏览器运行</strong>：不需要服务器端转换，内网和离线环境都能用</li>
                     </ul>
                     <div class="hero-cta cta-left">
-                        <a class="btn btn-primary" href="https://dwg.thingraph.site/">在线示例</a>
+                        <a class="btn btn-primary" href="https://docs.thingraph.site/zh/guide/getting-started">快速开始</a>
+                        <a class="btn btn-ghost" href="https://dwg.thingraph.site/">在线示例</a>
                         <a class="btn btn-ghost" href="https://github.com/thingraph1/dwg-viewer-example">GitHub 示例</a>
                         <a class="btn btn-ghost" href="https://www.npmjs.com/package/@x-viewer/core">npm</a>
                     </div>
@@ -207,7 +209,7 @@
                     </p>
                 </div>
                 <div class="code" role="figure" aria-label="代码示例">
-                    <div class="code-tabs" aria-hidden="true"><span class="on">viewer.js</span><span>index.html</span></div>
+                    <div class="code-tabs" aria-hidden="true"><span class="on">viewer.js</span></div>
 <pre><code><span class="c">// npm install three @x-viewer/core @x-viewer/dwg</span>
 <span class="k">import</span> { <span class="f">Viewer2d</span> } <span class="k">from</span> <span class="s">"@x-viewer/core"</span>;
 <span class="k">import</span> { <span class="f">enableDwgSupport</span> } <span class="k">from</span> <span class="s">"@x-viewer/dwg"</span>;
@@ -220,6 +222,7 @@
     src: <span class="s">"/drawings/plan.dwg"</span>,
 });
 viewer.<span class="f">goToHomeView</span>();</code></pre>
+                    <p class="note"><a href="https://docs.thingraph.site/zh/guide/getting-started">查看完整安装、字体与容器配置 →</a></p>
                 </div>
             </div>
         </section>
@@ -369,6 +372,7 @@ viewer.<span class="f">goToHomeView</span>();</code></pre>
                 <div>
                     <h4>开发者</h4>
                     <ul>
+                        <li><a href="https://docs.thingraph.site/zh/">开发文档</a></li>
                         <li><a href="https://dwg.thingraph.site/">在线示例</a></li>
                         <li><a href="https://github.com/thingraph1/dwg-viewer-example">示例代码</a></li>
                         <li><a href="https://www.npmjs.com/package/@x-viewer/core">npm 包</a></li>
