@@ -202,24 +202,27 @@
                         <a class="btn btn-ghost" href="https://www.npmjs.com/package/@x-viewer/core">npm</a>
                     </div>
                     <p class="note">
-                        The core viewer (<code>@x-viewer/core</code>) is free for commercial use (closed source), and our
-                        plugins, UI, Web Component and React packages are MIT. Commercial DWG parsing (powered by
-                        MLightCAD), drawing comparison (early access) and priority support are available under a
-                        commercial license — <a href="#contact">talk to us</a>.
+                        <strong>Free commercial use</strong> · You can embed and distribute the compiled <code>@x-viewer/core</code>
+                        as part of your product, including closed-source apps. The core is proprietary. Companion plugins and
+                        components use MIT. DXF needs no DWG package.
+                    </p>
+                    <p class="note">
+                        <strong>DWG and comparison</strong> · The public npm package <code>@x-viewer/dwg</code> uses LibreDWG
+                        (GPL-3.0-or-later). For closed-source DWG, <a href="#contact">contact us</a> about the separate
+                        commercial parser and distribution rights. Drawing comparison is a separately licensed private preview.
+                        <a href="https://docs.thingraph.site/guide/licensing">Check component licenses →</a>
                     </p>
                 </div>
                 <div class="code" role="figure" aria-label="Code example">
-                    <div class="code-tabs" aria-hidden="true"><span class="on">viewer.js</span></div>
-<pre><code><span class="c">// npm install three @x-viewer/core @x-viewer/dwg</span>
+                    <div class="code-tabs" aria-hidden="true"><span class="on">DXF · viewer.js</span></div>
+<pre><code><span class="c">// npm install three @x-viewer/core</span>
 <span class="k">import</span> { <span class="f">Viewer2d</span> } <span class="k">from</span> <span class="s">"@x-viewer/core"</span>;
-<span class="k">import</span> { <span class="f">enableDwgSupport</span> } <span class="k">from</span> <span class="s">"@x-viewer/dwg"</span>;
 
-<span class="f">enableDwgSupport</span>();
 <span class="k">const</span> viewer = <span class="k">new</span> <span class="f">Viewer2d</span>({ containerId: <span class="s">"viewer"</span> });
 <span class="k">await</span> viewer.<span class="f">setFont</span>([<span class="s">"/fonts/hershey-simplex.shx"</span>]);
 <span class="k">await</span> viewer.<span class="f">loadModel</span>({
     modelId: <span class="s">"plan"</span>,
-    src: <span class="s">"/drawings/plan.dwg"</span>,
+    src: <span class="s">"/drawings/plan.dxf"</span>,
 });
 viewer.<span class="f">goToHomeView</span>();</code></pre>
                     <p class="note"><a href="https://docs.thingraph.site/guide/getting-started">Complete installation, font and container setup →</a></p>

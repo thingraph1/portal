@@ -203,23 +203,24 @@
                         <a class="btn btn-ghost" href="https://www.npmjs.com/package/@x-viewer/core">npm</a>
                     </div>
                     <p class="note">
-                        核心查看器（<code>@x-viewer/core</code>）可免费商用（闭源分发），插件、UI、Web Component 与 React
-                        封装采用 MIT 协议。闭源商用 DWG 解析（由 MLightCAD 授权提供）、图纸比对（内测中）与优先技术支持提供商业授权，
-                        欢迎<a href="#contact">联系我们</a>。
+                        <strong>免费商用范围</strong>　可将编译后的 <code>@x-viewer/core</code> 作为产品的一部分免费使用和分发，包括闭源产品。核心包采用专有许可，配套插件和组件采用 MIT。DXF 无需 DWG 包。
+                    </p>
+                    <p class="note">
+                        <strong>DWG 与比对</strong>　公开 npm 包 <code>@x-viewer/dwg</code> 使用 LibreDWG（GPL-3.0-or-later）。
+                        闭源应用接入 DWG 前请<a href="#contact">联系我们</a>确认独立的商业解析器及分发授权。图纸比对单独授权，目前处于内测阶段。
+                        <a href="https://docs.thingraph.site/zh/guide/licensing">查看各组件的许可 →</a>
                     </p>
                 </div>
                 <div class="code" role="figure" aria-label="代码示例">
-                    <div class="code-tabs" aria-hidden="true"><span class="on">viewer.js</span></div>
-<pre><code><span class="c">// npm install three @x-viewer/core @x-viewer/dwg</span>
+                    <div class="code-tabs" aria-hidden="true"><span class="on">DXF · viewer.js</span></div>
+<pre><code><span class="c">// npm install three @x-viewer/core</span>
 <span class="k">import</span> { <span class="f">Viewer2d</span> } <span class="k">from</span> <span class="s">"@x-viewer/core"</span>;
-<span class="k">import</span> { <span class="f">enableDwgSupport</span> } <span class="k">from</span> <span class="s">"@x-viewer/dwg"</span>;
 
-<span class="f">enableDwgSupport</span>();
 <span class="k">const</span> viewer = <span class="k">new</span> <span class="f">Viewer2d</span>({ containerId: <span class="s">"viewer"</span> });
 <span class="k">await</span> viewer.<span class="f">setFont</span>([<span class="s">"/fonts/hershey-simplex.shx"</span>]);
 <span class="k">await</span> viewer.<span class="f">loadModel</span>({
     modelId: <span class="s">"plan"</span>,
-    src: <span class="s">"/drawings/plan.dwg"</span>,
+    src: <span class="s">"/drawings/plan.dxf"</span>,
 });
 viewer.<span class="f">goToHomeView</span>();</code></pre>
                     <p class="note"><a href="https://docs.thingraph.site/zh/guide/getting-started">查看完整安装、字体与容器配置 →</a></p>
