@@ -27,7 +27,7 @@ python3 -m http.server 8000     # then open http://localhost:8000
 - The numbers in the hero (installs, stars, downloads) are written by hand; the comment above them says where
   they come from. Update them every few months.
 - Screenshots are rendered from the public sample files in
-  [dwg-viewer-example](https://github.com/thingraph/dwg-viewer-example) and the BIM Viewer demo. Keep images under
+  [dwg-viewer-example](https://github.com/thingraph1/dwg-viewer-example) and the BIM Viewer demo. Keep images under
   ~150 KB (WebP, 1200–1600 px wide).
 - No inline `style="..."` attributes or inline scripts: the Content Security Policy in `_headers` blocks them.
 
